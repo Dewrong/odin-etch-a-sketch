@@ -16,16 +16,14 @@ function defaultContainer(){
 
     let boxes = document.querySelectorAll(".container > span");
     for(i =0; i < boxes.length; i++){    
-        boxes[i].addEventListener("mouseover", (event) => event.target.style.backgroundColor = "black");
+        boxes[i].addEventListener("mouseover", (event) => event.target.style.backgroundColor = randomColor());
     }
 }
 
 defaultContainer();
 
 
-function alternativeContainer(){
-
-    
+function alternativeContainer(){    
 
     let userInput = prompt("Please enter how many boxes a side you want.","");
 
@@ -48,4 +46,8 @@ function alternativeContainer(){
         boxes[i].addEventListener("mouseover", (event) => event.target.style.backgroundColor = "black");
     }
 
+}
+
+function randomColor(){
+    return 'hsla(' + (Math.random() * 360) + ', 100%, 50%, 1)';
 }
