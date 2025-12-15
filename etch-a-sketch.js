@@ -43,7 +43,7 @@ function alternativeContainer(){
 
     let boxes = document.querySelectorAll(".container > span");
     for(i =0; i < boxes.length; i++){    
-        boxes[i].addEventListener("mouseover", (event) => event.target.style.backgroundColor = "black");
+        boxes[i].addEventListener("mouseover", (event) => event.target.style.backgroundColor = randomColor());
     }
 
 }
